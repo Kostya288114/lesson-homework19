@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спортсмени</title>
+
+    <style>
+    /* .container {
+      display: flex;
+      gap: 50px;
+    }
+
+    .peopleContainer,
+    .newPeopleContainer {
+      width: 300px;
+      min-height: 300px;
+      border: 2px solid black;
+      padding: 10px;
+    }
+
+    .person {
+      border: 2px solid grey;
+      margin-bottom: 10px;
+      padding: 8px;
+    }
+
+    .person ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .addBtn {
+      color: green;
+      cursor: pointer;
+    }
+
+    .removeBtn {
+      color: red;
+      cursor: pointer;
+    } */
+  </style>
+  </head>
+  <body>
+
+    <!-- Задача 6 -->
+    <!--  Дано список спортсменів. Потрібно сформувати список тих, які будуть брати участь у змаганні.
+    При цьому є два стовпці. В одному відображені всі спортсмени, в іншому – список тих,
+    хто був вибраний. При натисканні на зелену стрілку спортсмен переміщається у список для змагань. 
+    При натисканні на червону стрілку спортсмен переміщається у загальний список. -->
+
+    <!-- <div class="container">
+      <div id="peopleContainer" class="peopleContainer">
+        <h3>Всі спортсмени</h3>
+      </div>
+
+      <div id="newPeopleContainer" class="newPeopleContainer">
+        <h3>Учасники змагання</h3>
+      </div>
+    </div> -->
+
+    <script>
+    // const people = [
+    //   { name: 'John Depp' },
+    //   { name: 'Sara Wik' },
+    //   { name: 'Den Miro' },
+    //   { name: 'Alan Woo' },
+    //   { name: 'Olga Sich' },
+    //   { name: 'Ivan Hal' }
+    // ]
+
+    // const peopleContainer = document.getElementById('peopleContainer')
+    // const newPeopleContainer = document.getElementById('newPeopleContainer')
+
+    // function addClick(personEl, btn) {
+    //   const addEvent = new CustomEvent('add', {
+    //     bubbles: true,
+    //     detail: {
+    //       personEl
+    //     }
+    //   })
+
+    //   btn.dispatchEvent(addEvent)
+    // }
+
+    // function removeClick(personEl, btn) {
+    //   const removeEvent = new CustomEvent('remove', {
+    //     bubbles: true,
+    //     detail: {
+    //       personEl
+    //     }
+    //   })
+
+    //   btn.dispatchEvent(removeEvent)
+    // }
+
+    // function createPersonEl(person) {
+    //   const personEl = document.createElement('div')
+    //   personEl.className = 'person'
+
+    //   const listNameEl = document.createElement('ul')
+
+    //   const nameEl = document.createElement('li')
+    //   nameEl.innerText = person.name
+
+    //   const btn = document.createElement('button')
+    //   btn.innerText = '➡'
+    //   btn.className = 'addBtn'
+
+    //   btn.onclick = () => addClick(personEl, btn)
+
+    //   listNameEl.append(nameEl, btn)
+    //   personEl.append(listNameEl)
+
+    //   return personEl
+    // }
+
+    // people.forEach(person => {
+    //   peopleContainer.append(createPersonEl(person))
+    // })
+
+    // function addPerson(e) {
+    //   const personEl = e.detail.personEl
+    //   const btn = personEl.querySelector('button')
+
+    //   btn.innerText = '⬅'
+    //   btn.className = 'removeBtn'
+
+    //   btn.onclick = () => removeClick(personEl, btn)
+
+    //   newPeopleContainer.append(personEl)
+    // }
+
+    // function removePerson(e) {
+    //   const personEl = e.detail.personEl
+    //   const btn = personEl.querySelector('button')
+
+    //   btn.innerText = '➡'
+    //   btn.className = 'addBtn'
+
+    //   btn.onclick = () => addClick(personEl, btn)
+
+    //   peopleContainer.append(personEl)
+    // }
+
+    // peopleContainer.addEventListener('add', addPerson)
+    // newPeopleContainer.addEventListener('remove', removePerson)
+  </script>
+
+  </body>
+</html>
